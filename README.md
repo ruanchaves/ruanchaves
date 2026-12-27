@@ -10,9 +10,7 @@ I use **Go, TypeScript and Python** to build the services, interfaces and evalua
 
 **[Hashformers](https://github.com/ruanchaves/hashformers)** splits hashtags into words across languages. It uses Transformers and beam search to find word boundaries, and exposes the same tools to AI agents through MCP.
 
-```text
-#naturallanguageprocessing  →  natural · language · processing
-```
+For example, `#machinelearning` becomes `machine` + `learning`.
 
 **[Napolab](https://github.com/ruanchaves/napolab)** is a benchmark for Portuguese language models. I released seven public datasets to help researchers compare models across tasks, including whether one sentence follows logically from another.
 
